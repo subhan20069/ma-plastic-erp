@@ -1,0 +1,34 @@
+{
+  "category": [
+    "General",
+    "Engine Oils",
+    "Industrial Lubricants",
+    "Hydraulic Fluids",
+    "Gear Oils",
+    "Chemicals & Additives",
+    "Fuel Treatments",
+    "Greases",
+    "Filters & Elements",
+    "Spare Parts",
+    "Hardware & Tools",
+    "Packaging",
+    "Other"
+  ],
+  "unit": [
+    "Piece",
+    "Box",
+    "Packet",
+    "Bottle",
+    "Litre",
+    "Kilogram",
+    "Gram",
+    "Drum / Barrel",
+    "Gallon",
+    "Meter",
+    "Roll",
+    "Set",
+    "Carton",
+    "Other",
+    "pascal"
+  ]
+}

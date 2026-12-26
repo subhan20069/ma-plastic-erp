@@ -1,0 +1,84 @@
+ERP update script  (05-11-2026 13:07)
+Python: 3.13.14
+Script folder: D:\softix\final version\erp - Copy
+
+Project folders dhoond raha hoon (1-2 minute lag sakte hain)...
+
+PROJECT: D:\softix\final version\erp - Copy
+  zip se modified: 05-11-2026 12:54
+  UPDATED  ui/main_window.py
+  UPDATED  utils/session.py
+  UPDATED  ui/views/report_common.py
+  UPDATED  ui/views/sale_invoice_view.py
+  UPDATED  services/sale_invoice_service.py
+
+PROJECT: D:\softix\final version\1 copy
+  zip se modified: 03-11-2026 12:42
+  UPDATED  ui/print_report.py
+  UPDATED  ui/views/stock_report_view.py
+  UPDATED  ui/views/stock_value_view.py
+  UPDATED  ui/main_window.py
+  UPDATED  utils/session.py
+  UPDATED  ui/views/report_common.py
+  UPDATED  ui/views/sale_pages.py
+  UPDATED  ui/views/sale_invoice_view.py
+  UPDATED  services/sale_invoice_service.py
+
+PROJECT: D:\softix\final version\erp - Copy - Copy
+  zip se modified: 03-11-2026 12:42
+  UPDATED  ui/print_report.py
+  UPDATED  ui/views/stock_report_view.py
+  UPDATED  ui/views/stock_value_view.py
+  UPDATED  ui/main_window.py
+  UPDATED  utils/session.py
+  UPDATED  ui/views/report_common.py
+  UPDATED  ui/views/sale_pages.py
+  UPDATED  ui/views/sale_invoice_view.py
+  UPDATED  services/sale_invoice_service.py
+
+PROJECT: D:\softix\softix\backup of erp
+  zip se modified: 02-11-2026 16:19
+  ERROR: jagah nahi mili: import sale_pages  (is folder mein kuch nahi badla)
+
+PROJECT: D:\softix\softix\chatgpt  erp version\erp - Copy
+  zip se modified: 03-11-2026 14:52
+  UPDATED  ui/print_report.py
+  UPDATED  ui/views/stock_report_view.py
+  UPDATED  ui/views/stock_value_view.py
+  UPDATED  ui/main_window.py
+  UPDATED  utils/session.py
+  UPDATED  ui/views/report_common.py
+  UPDATED  ui/views/sale_pages.py
+  UPDATED  ui/views/sale_invoice_view.py
+  UPDATED  services/sale_invoice_service.py
+
+PROJECT: D:\softix\softix\erp
+  zip se modified: 02-11-2026 14:07
+  ERROR: jagah nahi mili: import sale_pages  (is folder mein kuch nahi badla)
+
+PROJECT: D:\softix\softix\erp - Copy
+  zip se modified: 03-11-2026 15:05
+  UPDATED  ui/print_report.py
+  UPDATED  ui/views/stock_report_view.py
+  UPDATED  ui/views/stock_value_view.py
+  UPDATED  ui/main_window.py
+  UPDATED  utils/session.py
+  UPDATED  ui/views/report_common.py
+  UPDATED  ui/views/sale_pages.py
+  UPDATED  ui/views/sale_invoice_view.py
+  UPDATED  services/sale_invoice_service.py
+
+PROJECT: D:\softix\softix\erp - Copy (2)\erp - Copy
+  zip se modified: 03-11-2026 12:42
+  UPDATED  ui/print_report.py
+  UPDATED  ui/views/stock_report_view.py
+  UPDATED  ui/views/stock_value_view.py
+  UPDATED  ui/main_window.py
+  UPDATED  utils/session.py
+  UPDATED  ui/views/report_common.py
+  UPDATED  ui/views/sale_pages.py
+  UPDATED  ui/views/sale_invoice_view.py
+  UPDATED  services/sale_invoice_service.py
+
+DONE. Ab app BAND karke dobara chalayen.
+Agar kai PROJECT folders aaye hain to wohi chalayen jahan se aap run.bat / main.py kholte hain.
